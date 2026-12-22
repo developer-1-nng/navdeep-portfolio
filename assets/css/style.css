@@ -3,7 +3,7 @@
 ══════════════════════════════════════════════ */
 :root {
   /* ── Identity */
-  --name: "Alex Morgan";
+  --name: "Navdeep Gavkar";
   /* ── Accent */
   --blue-500: #2563EB;
   --blue-400: #3B82F6;
@@ -511,8 +511,16 @@ section{padding:6rem 0}
   z-index:-1;
 }
 .about-initials{position:relative;z-index:1}
+.about-photo{
+  position:absolute;inset:0;z-index:2;
+  width:100%;height:100%;
+  object-fit:cover;object-position:center top;
+  border-radius:inherit;
+}
+.about-avatar.has-photo .about-initials{display:none}
 .about-experience-pill{
   position:absolute;
+  z-index:3;
   bottom:-20px;right:-20px;
   background:var(--blue-500);
   color:#fff;
@@ -636,8 +644,11 @@ section{padding:6rem 0}
 }
 .timeline::before{
   content:'';
-  position:absolute;left:0;top:0;bottom:0;
-  width:1px;
+  /* line and dots share one axis: x = 0 of .timeline (centered via translateX) */
+  position:absolute;left:0;bottom:0;
+  top:calc(2.2rem + 9px);            /* starts at the centre of the first dot */
+  width:2px;
+  transform:translateX(-50%);
   background:linear-gradient(to bottom,var(--blue-500),transparent);
 }
 .timeline-item{
@@ -647,9 +658,10 @@ section{padding:6rem 0}
 }
 .timeline-item:last-child{padding-bottom:0}
 .timeline-dot{
-  position:absolute;
-  left: -2.5rem;
-  top: 3.2rem;
+  /* left = -(timeline padding-left) puts the dot's centre exactly on the line */
+  position:absolute;left:-2rem;
+  transform:translateX(-50%);
+  top:2.2rem;                        /* centre aligns with the company/role row of the card */
   width:18px;height:18px;
   background:var(--blue-500);
   border-radius:50%;
@@ -810,6 +822,27 @@ section{padding:6rem 0}
   border-radius:100px;
   font-weight:500;
 }
+.project-roadmap{
+  margin-bottom:1.2rem;
+  padding:.8rem 1rem;
+  background:rgba(217,119,6,.06);
+  border:1px dashed rgba(217,119,6,.35);
+  border-radius:var(--r-sm);
+}
+.project-roadmap-title{
+  font-size:.68rem;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;
+  color:#F59E0B;
+  margin-bottom:.4rem;
+}
+.project-roadmap ul{display:flex;flex-direction:column;gap:.25rem}
+.project-roadmap li{
+  font-size:.78rem;color:var(--text-secondary);
+  padding-left:1rem;position:relative;line-height:1.5;
+}
+.project-roadmap li::before{
+  content:'◦';position:absolute;left:0;color:#F59E0B;
+}
 .project-actions{
   display:flex;gap:.7rem;
 }
@@ -826,6 +859,7 @@ section{padding:6rem 0}
   color:var(--text-primary);
   border:1px solid var(--border);
 }
+.btn-disabled{opacity:.6;cursor:default;pointer-events:none;border-style:dashed}
 .btn-project-github:hover{
   background:var(--bg-500);
   border-color:var(--border-hover);
@@ -1074,7 +1108,7 @@ footer{
   .hamburger{display:flex}
   .timeline{padding-left:1rem}
   .timeline-item{padding-left:2rem}
-  .timeline-dot{left:-1.8rem}
+  .timeline-dot{left:-1rem}
   .hero-stats{flex-wrap:wrap;gap:1.5rem}
   .about-highlights{grid-template-columns:1fr}
   .exp-header{flex-direction:column}

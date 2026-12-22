@@ -5,129 +5,129 @@ const PORTFOLIO_DATA = {
 
   /* ── Typing animation phrases */
   typingPhrases: [
-    'Frontend Engineer',
+    'Senior Software Engineer',
     'Angular Specialist',
-    'TypeScript Engineer',
-    'RxJS Practitioner',
-    'UI Performance Expert'
+    'Microfrontend Engineer',
+    'Angular + Spring Boot Developer',
+    'RxJS Practitioner'
   ],
 
-  /* ── Counter targets */
-  counters: { years: 4, projects: 10, apps: 6 },
+  /* ── Hero stat counters (values come from the resume) */
+  counters: { years: 5, microfrontends: 5, awards: 2 },
 
-  /* ── Skills: [emoji, name, level(0-100)] */
+  /* ── Profile photo (About section). Leave '' to show your initials.
+     Path is relative to index.html (default: assets/images/profile.jpg).
+     Square or portrait works best; it is cropped to a square, anchored to the top. */
+  profilePhoto: 'assets/images/profile.jpg',
+
+  /* ── Skills: [emoji, name, level(0-100)]  — levels are self-assessed, adjust freely */
   skills: [
-    ['🅰', 'Angular (v11–19)', 96],
+    ['🅰', 'Angular (v11–22)', 96],
     ['📘', 'TypeScript', 93],
     ['🌐', 'JavaScript ES6+', 91],
     ['🔄', 'RxJS', 90],
-    ['📄', 'HTML5', 94],
-    ['🎨', 'CSS3 / SCSS', 91],
+    ['🎨', 'HTML5 / CSS3 / SCSS', 93],
     ['💎', 'Angular Material', 88],
-    ['🔌', 'REST APIs', 89],
-    ['📊', 'D3.js / amCharts', 80],
-    ['🔧', 'Git / GitHub / GitLab', 92],
+    ['🧩', 'Microfrontends / Module Federation', 82],
+    ['📊', 'AG Grid Enterprise', 85],
+    ['🔌', 'REST API Integration', 89],
     ['🔐', 'Keycloak / OAuth2 / OIDC', 82],
-    ['🛡', 'RBAC / Security', 80],
-    ['⚡', 'Performance Optimization', 85],
-    ['🧪', 'Jasmine / Karma / TDD', 79],
-    ['🗄', 'Node.js / Express.js', 68],
-    ['☁', 'Azure Pipelines / CI-CD', 70],
+    ['🛡', 'RBAC / JWT', 80],
+    ['📈', 'D3.js / dc.js / amCharts', 78],
+    ['🧪', 'Jasmine / Karma', 80],
+    ['☕', 'Java', 62],
+    ['🍃', 'Spring Boot', 62],
+    ['🌐', 'Spring Cloud (Gateway, Eureka, Feign)', 55],
+    ['🗃', 'Spring Data JPA / Hibernate', 58],
+    ['🗄', 'MySQL / PostgreSQL', 62],
+    ['🔧', 'Git / GitHub / GitLab', 92],
+    ['🐳', 'Docker', 55],
+    ['⚙', 'CircleCI / GitHub Actions', 65],
+    ['🤖', 'AI-Assisted Dev (Copilot, Devin)', 85],
   ],
 
   /* ── Experience */
   experience: [
     {
+      company: 'Altimetrik (Citi Client)',
+      role: 'Senior Software Engineer',
+      duration: 'Jun 2026 – Present',
+      location: 'India',
+      responsibilities: [
+        'Develop and maintain enterprise Angular 19/20/22 applications, delivering UI features, enhancements, defect fixes, and ongoing application support',
+        'Contribute across five microfrontend applications covering Dashboard, Account Management, Document Management, Document Management V2, and Account Closure',
+        'Integrate remote applications through Webpack Module Federation, configuring remote routes, runtime module loading, and environment-driven remote URLs',
+        'Implement host–remote communication using shared Angular services, RxJS, and session storage; troubleshoot module loading, routing, and integration issues',
+        'Build and enhance enterprise tables and modal workflows using AG Grid Enterprise and Citi\u2019s internal LPL component library',
+        'Configure grid capabilities including column definitions, custom cell renderers, filtering, sorting, state handling, and Excel export against existing backend APIs',
+        'Write and maintain unit tests with Jasmine and Karma; address static-analysis findings and participate in code reviews',
+        'Use GitHub Copilot and Devin for UI story development, debugging, refactoring, multi-file changes, and unit-test generation',
+      ],
+      tags: ['Angular 19/20/22', 'Module Federation', 'Microfrontends', 'AG Grid Enterprise', 'RxJS', 'Jasmine', 'Karma', 'GitHub Copilot', 'Devin'],
+    },
+    {
       company: 'Sibiliti (Centelon Solutions)',
       role: 'Senior Software Engineer I',
-      duration: 'Aug 2024 – Present',
+      duration: 'Aug 2024 – May 2026',
       location: 'Pune, India',
       responsibilities: [
-        'Implemented secure authentication using Keycloak with OAuth2 and OpenID Connect',
-        'Designed and implemented Role-Based Access Control (RBAC) for feature-level permissions',
-        'Developed enterprise-grade reusable Angular components and shared UI modules',
-        'Implemented route guards to detect unsaved form changes and prevent data loss',
-        'Resolved security vulnerabilities and dependency issues identified during security audits',
-        'Delivered pixel-perfect responsive UI from Figma using Angular Material, SCSS, Flexbox, and CSS Grid',
-        'Optimized application performance using lazy loading, efficient RxJS patterns, and improved change detection',
-        'Integrated RESTful APIs and managed complex asynchronous data flows using reactive programming',
-        'Leveraged AI-assisted tools including GitHub Copilot and Claude Code for rapid UI scaffolding, debugging, and code generation',
-        'Participated in Agile ceremonies, sprint planning, backlog grooming, and peer code reviews',
+        'Implemented secure authentication using Keycloak, OAuth2, and OpenID Connect; developed role-based access control (RBAC) for feature-level permissions',
+        'Built reusable Angular components and shared UI modules, and implemented route guards to detect unsaved form changes',
+        'Delivered responsive, Figma-aligned interfaces using Angular Material, SCSS, Flexbox, and CSS Grid',
+        'Improved application performance through lazy loading, efficient RxJS patterns, and change-detection improvements',
+        'Integrated RESTful APIs and handled asynchronous data flows using Angular services and reactive programming',
+        'Addressed dependency and security vulnerabilities identified during application security reviews',
       ],
-      tags: ['Angular 19', 'Keycloak', 'OAuth2', 'RBAC', 'RxJS', 'Angular Material', 'SCSS', 'GitHub Copilot'],
+      tags: ['Angular', 'Keycloak', 'OAuth2', 'OIDC', 'RBAC', 'RxJS', 'Angular Material', 'SCSS'],
     },
     {
       company: 'Sibiliti (Centelon Solutions)',
-      role: 'Software Engineer I',
-      duration: 'Sep 2022 – Jul 2024',
+      role: 'Software Engineer I (earlier Junior Software Engineer)',
+      duration: 'Mar 2022 – Jul 2024',
       location: 'Pune, India',
       responsibilities: [
-        'Developed configurable dynamic forms and reusable data table components powering multiple modules',
-        'Built interactive analytics dashboards using D3.js, dc.js, and amCharts for data visualization',
-        'Integrated backend services using Angular services, RxJS operators, and REST APIs',
-        'Developed complex UI including nested tables, repeatable sections, and dependent dropdowns',
-        'Implemented custom Angular directives for input masking and advanced UI behaviours',
-        'Built reusable global search and filtering system with dynamic query builder',
-        'Performed Angular version upgrades and dependency migrations across the codebase',
-        'Maintained multiple Angular applications derived from a shared base architecture',
+        'Developed configurable dynamic forms and reusable data-table components, including nested tables, repeatable sections, and dependent dropdowns',
+        'Built interactive analytics dashboards using D3.js, dc.js, and amCharts; integrated backend services using REST APIs and RxJS',
+        'Implemented custom Angular directives for input masking and UI behaviour, plus global search, filtering, and a dynamic query builder',
+        'Contributed to Angular application maintenance, shared architecture, version upgrades, and dependency migrations',
+        'Developed Angular modules using Reactive Forms and Angular Material; implemented pagination, sorting, and filtering with backend API integration',
       ],
-      tags: ['Angular 13–17', 'D3.js', 'dc.js', 'amCharts', 'RxJS', 'TypeScript', 'PrimeNG', 'AG Grid'],
-    },
-    {
-      company: 'Sibiliti (Centelon Solutions)',
-      role: 'Junior Software Engineer',
-      duration: 'Mar 2022 – Jul 2022',
-      location: 'Pune, India',
-      responsibilities: [
-        'Assisted development of Angular modules using Reactive Forms and Angular Material',
-        'Implemented pagination, sorting, and filtering with backend API integration',
-        'Supported frontend feature development and debugging on enterprise applications',
-      ],
-      tags: ['Angular 11', 'Reactive Forms', 'Angular Material', 'REST APIs', 'Git'],
+      tags: ['Angular', 'D3.js', 'dc.js', 'amCharts', 'Reactive Forms', 'RxJS', 'PrimeNG', 'AG Grid'],
     },
   ],
 
-  /* ── Projects */
+  /* ── Projects
+     status  → shows an amber status badge (e.g. 'In Progress')
+     roadmap → "Planned next" list (only shown if present)
+     demo    → '#' or empty hides the Live Demo button            */
   projects: [
+    {
+      emoji: '🛒',
+      gradient: 'linear-gradient(135deg,#0D1320,#0f2a26)',
+      title: 'E-commerce Backend — Microservices',
+      status: 'In Progress',
+      featured: false,
+      description: 'Distributed e-commerce backend currently being built with Java and Spring Boot as independently structured services. Centralised routing through Spring Cloud Gateway, service registration and discovery with Netflix Eureka, and service-to-service calls through OpenFeign. Relational persistence with Spring Data JPA and Hibernate on MySQL and PostgreSQL.',
+      tech: ['Java', 'Spring Boot', 'Spring Cloud Gateway', 'Netflix Eureka', 'OpenFeign', 'Spring Data JPA', 'Hibernate', 'MySQL', 'PostgreSQL'],
+      roadmap: [
+        'Spring Security 6 + Keycloak (JWT, RBAC)',
+        'Kafka (KRaft) events with transactional outbox',
+        'Resilience4j timeouts, retries, circuit breaker',
+        'Docker Compose + GitHub Actions CI/CD',
+        'Angular storefront integrated with the APIs',
+      ],
+      github: '',   // no repo yet — shows "Repo coming soon"
+      demo: '',
+    },
     {
       emoji: '📋',
       gradient: 'linear-gradient(135deg,#0D1320,#1a2a4a)',
       title: 'Dynamic Form Builder',
       featured: true,
-      description: 'Drag-and-drop Angular form designer with field placement, resizing, and nested layouts using Angular Gridster. Features real-time preview, configuration panel, and JSON schema generation for backend-driven form rendering.',
+      description: 'Drag-and-drop Angular form designer with field placement, resizing, and nested layouts using Angular Gridster. Includes a real-time preview, a configuration panel, and JSON-based form schemas for configurable, backend-driven form rendering.',
       tech: ['Angular', 'TypeScript', 'Angular Material', 'Angular Gridster', 'JSON Schema'],
       github: 'https://github.com/developer-1-nng/form-designer',
       demo: 'https://form-designer-eight.vercel.app/',
-    },
-    {
-      emoji: '🔍',
-      gradient: 'linear-gradient(135deg,#0D1320,#1a0d0d)',
-      title: 'Crime Intelligence System',
-      featured: false,
-      description: 'Angular 19 application for crime data analysis and intelligence reporting. Built with component-based architecture, TypeScript, and SCSS — showcasing structured data presentation and clean UI design.',
-      tech: ['Angular 19', 'TypeScript', 'SCSS', 'HTML5', 'Angular CLI'],
-      github: 'https://github.com/developer-1-nng/crime-intelligence-system',
-      demo: 'https://crime-intelligence-system.vercel.app/',
-    },
-    {
-      emoji: '📊',
-      gradient: 'linear-gradient(135deg,#0D1320,#1a3020)',
-      title: 'Interactive Analytics Dashboard',
-      featured: false,
-      description: 'Data-driven analytics platform with rich visualizations built using D3.js, dc.js, and amCharts. Features cross-filtering, drill-downs, and real-time data updates via reactive RxJS streams.',
-      tech: ['Angular', 'D3.js', 'dc.js', 'amCharts', 'RxJS', 'REST APIs'],
-      github: 'https://github.com/developer-1-nng/analytics-dashboard',
-      demo: 'https://analytics-dashboard-tau-kohl.vercel.app/',
-    },
-    {
-      emoji: '🔐',
-      gradient: 'linear-gradient(135deg,#0D1320,#2a1a3a)',
-      title: 'Secure Enterprise App (Keycloak)',
-      featured: false,
-      description: 'Enterprise Angular application with Keycloak-based SSO, OAuth2/OIDC authentication, role-based access control (RBAC), route guards for unsaved changes, and OWASP-compliant security practices.',
-      tech: ['Angular', 'Keycloak', 'OAuth2', 'OpenID Connect', 'RBAC', 'SCSS'],
-      github: 'https://github.com/developer-1-nng',
-      demo: '#',
     },
     {
       emoji: '📦',
@@ -140,12 +140,34 @@ const PORTFOLIO_DATA = {
       github: 'https://github.com/developer-1-nng',
       demo: 'https://www.npmjs.com/package/ngx-mat-selection-list-search',
     },
+    {
+      emoji: '📊',
+      gradient: 'linear-gradient(135deg,#0D1320,#1a3020)',
+      title: 'Interactive Analytics Dashboard',
+      featured: false,
+      description: 'Data-driven analytics platform with rich visualizations built using D3.js, dc.js, and amCharts. Features cross-filtering, drill-downs, and real-time data updates via reactive RxJS streams.',
+      tech: ['Angular', 'D3.js', 'dc.js', 'amCharts', 'RxJS', 'REST APIs'],
+      github: 'https://github.com/developer-1-nng/analytics-dashboard',
+      demo: 'https://analytics-dashboard-tau-kohl.vercel.app/',
+    },
+    {
+      emoji: '🔍',
+      gradient: 'linear-gradient(135deg,#0D1320,#1a0d0d)',
+      title: 'Crime Intelligence System',
+      featured: false,
+      description: 'Angular 19 application for crime data analysis and intelligence reporting. Built with component-based architecture, TypeScript, and SCSS — showcasing structured data presentation and clean UI design.',
+      tech: ['Angular 19', 'TypeScript', 'SCSS', 'HTML5', 'Angular CLI'],
+      github: 'https://github.com/developer-1-nng/crime-intelligence-system',
+      demo: 'https://crime-intelligence-system.vercel.app/',
+    },
   ],
 
-  /* ── Certifications & Awards */
+  /* ── Certifications & Awards (year is optional) */
   certifications: [
     { icon: '📦', name: 'ngx-mat-selection-list-search', issuer: 'Published npm Package — Open Source Author', year: '2025' },
     { icon: '🅰', name: 'Angular – The Complete Guide (2025 Edition)', issuer: 'Udemy', year: '2025' },
+    { icon: '🤖', name: 'Gen AI ASCEND Integrated – Developer', issuer: 'Certification', year: '' },
+    { icon: '✨', name: 'Gemini Enterprise Agent Development', issuer: 'Certification', year: '' },
     { icon: '🧪', name: 'Unit Testing JavaScript with Jasmine', issuer: 'Udemy', year: '2023' },
     { icon: '🌐', name: 'Responsive Real-World Websites with HTML & CSS', issuer: 'Udemy', year: '2022' },
     { icon: '🏆', name: 'Stand Out Performer Award', issuer: 'Sibiliti', year: 'Mar 2025' },
@@ -157,7 +179,20 @@ const PORTFOLIO_DATA = {
    FORM VARS
 ═══════════════════════════════════════════════════ */
 
-const FORMSPREE_URL = "https://formspree.io/f/mwvzqeqd"
+const FORMSPREE_URL = "https://formspree.io/f/mwvzqeqd";
+
+/* ═══════════ PROFILE PHOTO (falls back to initials if missing/broken) ═══════════ */
+(function () {
+  const src = PORTFOLIO_DATA.profilePhoto;
+  const avatar = document.querySelector('.about-avatar');
+  if (!src || !avatar) return;
+  const img = new Image();
+  img.className = 'about-photo';
+  img.alt = 'Navdeep Gavkar';
+  img.onload = () => { avatar.classList.add('has-photo'); avatar.appendChild(img); };
+  img.src = src;
+})();
+
 
 /* ═══════════════════════════════════════════════════
    RENDER SKILLS
@@ -213,12 +248,23 @@ PORTFOLIO_DATA.experience.forEach(exp => {
 const projectsGrid = document.getElementById('projectsGrid');
 PORTFOLIO_DATA.projects.forEach(p => {
   const isNpm = !!p.npm;
+  const hasDemo = !!p.demo && p.demo !== '#';
+  const badge = p.status
+    ? `<span class="project-featured-badge" style="background:#D97706">🚧 ${p.status}</span>`
+    : (p.featured && isNpm)
+      ? '<span class="project-featured-badge" style="background:#CC3534">📦 npm Package</span>'
+      : p.featured ? '<span class="project-featured-badge">Featured</span>' : '';
+  const roadmap = (p.roadmap && p.roadmap.length) ? `
+        <div class="project-roadmap">
+          <div class="project-roadmap-title">Planned next</div>
+          <ul>${p.roadmap.map(r => `<li>${r}</li>`).join('')}</ul>
+        </div>` : '';
   projectsGrid.innerHTML += `
     <div class="project-card reveal">
       <div class="project-thumb" style="background:${p.gradient}">
         <div class="project-thumb-inner">${p.emoji}</div>
         <div class="project-thumb-overlay"></div>
-        ${p.featured && isNpm ? '<span class="project-featured-badge" style="background:#CC3534">📦 npm Package</span>' : p.featured ? '<span class="project-featured-badge">Featured</span>' : ''}
+        ${badge}
       </div>
       <div class="project-body">
         <div class="project-title" style="${isNpm ? 'font-family:monospace;font-size:.92rem;letter-spacing:-.01em' : ''}">${p.title}</div>
@@ -231,13 +277,13 @@ PORTFOLIO_DATA.projects.forEach(p => {
         <div class="project-tech">
           ${p.tech.map(t => `<span class="project-tech-tag">${t}</span>`).join('')}
         </div>
+        ${roadmap}
         <div class="project-actions">
-          <a href="${p.github}" class="btn-project btn-project-github" target="_blank" rel="noopener">
-            ⟨/⟩ GitHub
-          </a>
-          <a href="${isNpm ? p.npm : p.demo}" class="btn-project btn-project-demo" target="_blank" rel="noopener">
-            ${isNpm ? '📦 View on npm' : '↗ Live Demo'}
-          </a>
+          ${p.github
+            ? `<a href="${p.github}" class="btn-project btn-project-github" target="_blank" rel="noopener">⟨/⟩ GitHub</a>`
+            : `<span class="btn-project btn-project-github btn-disabled" aria-disabled="true">🚧 Repo coming soon</span>`}
+          ${isNpm ? `<a href="${p.npm}" class="btn-project btn-project-demo" target="_blank" rel="noopener">📦 View on npm</a>`
+            : hasDemo ? `<a href="${p.demo}" class="btn-project btn-project-demo" target="_blank" rel="noopener">↗ Live Demo</a>` : ''}
         </div>
       </div>
     </div>
@@ -256,35 +302,33 @@ PORTFOLIO_DATA.certifications.forEach((cert, i) => {
       <div>
         <div class="cert-name">${cert.name}</div>
         <div class="cert-issuer">${cert.issuer}</div>
-        <div class="cert-year">${cert.year}</div>
+        ${cert.year ? `<div class="cert-year">${cert.year}</div>` : ''}
       </div>
     </div>
   `;
 });
 
-
-
 /* ═══════════════════════════════════════════════════
    TYPING ANIMATION
 ═══════════════════════════════════════════════════ */
-(function () {
+(function(){
   const el = document.getElementById('typedText');
   const phrases = PORTFOLIO_DATA.typingPhrases;
   let pi = 0, ci = 0, deleting = false;
-  function type() {
+  function type(){
     const phrase = phrases[pi];
-    if (!deleting) {
-      el.textContent = phrase.slice(0, ++ci);
-      if (ci === phrase.length) {
+    if(!deleting){
+      el.textContent = phrase.slice(0,++ci);
+      if(ci === phrase.length){
         deleting = true;
         setTimeout(type, 1800);
         return;
       }
     } else {
-      el.textContent = phrase.slice(0, --ci);
-      if (ci === 0) {
+      el.textContent = phrase.slice(0,--ci);
+      if(ci === 0){
         deleting = false;
-        pi = (pi + 1) % phrases.length;
+        pi = (pi+1) % phrases.length;
         setTimeout(type, 400);
         return;
       }
@@ -297,13 +341,13 @@ PORTFOLIO_DATA.certifications.forEach((cert, i) => {
 /* ═══════════════════════════════════════════════════
    COUNTER ANIMATION
 ═══════════════════════════════════════════════════ */
-function animateCounter(el, target, duration = 1600) {
+function animateCounter(el, target, duration=1600){
   let start = null;
-  function step(ts) {
-    if (!start) start = ts;
-    const p = Math.min((ts - start) / duration, 1);
+  function step(ts){
+    if(!start) start = ts;
+    const p = Math.min((ts-start)/duration,1);
     el.textContent = Math.floor(p * target);
-    if (p < 1) requestAnimationFrame(step);
+    if(p < 1) requestAnimationFrame(step);
     else el.textContent = target;
   }
   requestAnimationFrame(step);
@@ -314,33 +358,33 @@ function animateCounter(el, target, duration = 1600) {
 ═══════════════════════════════════════════════════ */
 const revealObs = new IntersectionObserver(entries => {
   entries.forEach(e => {
-    if (e.isIntersecting) {
+    if(e.isIntersecting){
       e.target.classList.add('visible');
       /* skill bar fill */
       const fill = e.target.querySelector('.skill-level-fill');
-      if (fill) {
+      if(fill){
         const lvl = fill.dataset.level / 100;
         fill.style.transform = `scaleX(${lvl})`;
       }
       revealObs.unobserve(e.target);
     }
   });
-}, { threshold: 0.12 });
+}, {threshold:0.12});
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
 /* counter observer */
 const counterObs = new IntersectionObserver(entries => {
   entries.forEach(e => {
-    if (e.isIntersecting) {
+    if(e.isIntersecting){
       animateCounter(document.getElementById('counter-years'), PORTFOLIO_DATA.counters.years);
-      animateCounter(document.getElementById('counter-projects'), PORTFOLIO_DATA.counters.projects);
-      animateCounter(document.getElementById('counter-apps'), PORTFOLIO_DATA.counters.apps);
+      animateCounter(document.getElementById('counter-mfe'), PORTFOLIO_DATA.counters.microfrontends);
+      animateCounter(document.getElementById('counter-awards'), PORTFOLIO_DATA.counters.awards);
       counterObs.disconnect();
     }
   });
-}, { threshold: 0.5 });
+}, {threshold:0.5});
 const heroStats = document.querySelector('.hero-stats');
-if (heroStats) counterObs.observe(heroStats);
+if(heroStats) counterObs.observe(heroStats);
 
 /* ═══════════════════════════════════════════════════
    NAVBAR SCROLL + SMOOTH SCROLL
@@ -379,7 +423,7 @@ document.getElementById('themeToggle').addEventListener('click', () => {
 });
 /* Restore saved theme */
 const saved = localStorage.getItem('theme');
-if (saved) document.documentElement.dataset.theme = saved;
+if(saved) document.documentElement.dataset.theme = saved;
 
 /* ═══════════════════════════════════════════════════
    MOBILE MENU
@@ -395,7 +439,7 @@ document.querySelectorAll('.mobile-nav-link').forEach(link => {
    SCROLL TO TOP
 ═══════════════════════════════════════════════════ */
 document.getElementById('scrollTop').addEventListener('click', () => {
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({top:0, behavior:'smooth'});
 });
 
 /* ═══════════════════════════════════════════════════
@@ -448,12 +492,12 @@ const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('.nav-links a');
 const spyObs = new IntersectionObserver(entries => {
   entries.forEach(e => {
-    if (e.isIntersecting) {
+    if(e.isIntersecting){
       navLinks.forEach(a => {
-        a.style.color = a.getAttribute('href') === '#' + e.target.id
+        a.style.color = a.getAttribute('href') === '#'+e.target.id
           ? 'var(--blue-400)' : '';
       });
     }
   });
-}, { threshold: 0.4 });
+}, {threshold:0.4});
 sections.forEach(s => spyObs.observe(s));
