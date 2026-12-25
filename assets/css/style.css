@@ -513,10 +513,13 @@ section{padding:6rem 0}
 .about-initials{position:relative;z-index:1}
 .about-photo{
   position:absolute;inset:0;z-index:2;
-  width:100%;height:100%;
-  object-fit:cover;object-position:center top;
+  background-size:cover;background-position:center top;background-repeat:no-repeat;
   border-radius:inherit;
+  -webkit-user-select:none;user-select:none;
+  -webkit-touch-callout:none;
 }
+.about-avatar.has-photo{-webkit-user-select:none;user-select:none}
+@media print{.about-photo{display:none}.about-avatar.has-photo .about-initials{display:block}}
 .about-avatar.has-photo .about-initials{display:none}
 .about-experience-pill{
   position:absolute;

@@ -186,11 +186,22 @@ const FORMSPREE_URL = "https://formspree.io/f/mwvzqeqd";
   const src = PORTFOLIO_DATA.profilePhoto;
   const avatar = document.querySelector('.about-avatar');
   if (!src || !avatar) return;
-  const img = new Image();
-  img.className = 'about-photo';
-  img.alt = 'Navdeep Gavkar';
-  img.onload = () => { avatar.classList.add('has-photo'); avatar.appendChild(img); };
-  img.src = src;
+  // Drawn as a CSS background (not an <img>) so there is no "Save image as…".
+  // This only deters casual copying: anything a browser displays can still be fetched.
+  const probe = new Image();
+  probe.onload = () => {
+    const photo = document.createElement('div');
+    photo.className = 'about-photo';
+    photo.setAttribute('role', 'img');
+    photo.setAttribute('aria-label', 'Navdeep Gavkar');
+    photo.style.backgroundImage = `url("${src}")`;
+    avatar.classList.add('has-photo');
+    avatar.appendChild(photo);
+    ['contextmenu', 'dragstart', 'selectstart'].forEach(evt =>
+      avatar.addEventListener(evt, e => e.preventDefault())
+    );
+  };
+  probe.src = src;
 })();
 
 

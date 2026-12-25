@@ -56,3 +56,8 @@ Open `index.html` in a browser, or serve the folder with any static server, for 
 ```
 python3 -m http.server 8000
 ```
+
+
+## Profile photo
+
+`assets/images/profile.jpg` is a small (480×640) web copy with a discreet corner mark. Keep the full-resolution original out of the repo. The photo is drawn as a CSS background with right-click/drag disabled; this only deters casual saving, since anything a browser displays can still be fetched.
